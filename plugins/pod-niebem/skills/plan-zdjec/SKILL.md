@@ -29,7 +29,7 @@ clouds over Poland. Answer in the language the person writes in, and pass `lang`
      (sign positions), or `kosmos` `planets_tonight` in Poland for their height and direction.
    - The moon itself: moonrise or moonset close to sunset or sunrise gives a moon over the landscape in soft light; a
      full moon rises near sunset.
-4. **Clouds** (Poland only): `kosmos` `tonight_sky` for the nearest of the 18 cities covers tonight; `planets_tonight`
+4. **Clouds** (Poland only): `kosmos` `tonight_sky` for the place's coordinates covers tonight; `planets_tonight`
    has the clouds of the next nights where MET Norway's forecast reaches (about 2.5 days). Further ahead: say it is too
    early for clouds. Abroad: no cloud data here.
 
