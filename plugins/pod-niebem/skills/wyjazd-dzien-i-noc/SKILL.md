@@ -6,7 +6,7 @@ description: Plan the daylight and the nights of a trip - how much daylight ther
 # A trip: the day and the night
 
 `slonce` computes the sun and the moon for any place and day (251 places by name, anywhere else by `lat`, `lon` and
-`tz`). `kosmos` adds the night sky and the clouds over Poland (any place by `lat` and `lon`, or a voivodeship city by name).
+`tz`). `kosmos` adds the night sky and the clouds anywhere (`lat` and `lon`, with `tz` outside Poland, or a Polish voivodeship city by name).
 Answer in the language the person writes in, and pass `lang` (`pl` or `en`) to every tool.
 
 ## Steps
@@ -23,12 +23,11 @@ Answer in the language the person writes in, and pass `lang` (`pl` or `en`) to e
 4. **Clock change** → `clock_change` for the year when the trip is in late March or late October in Poland (or an EU
    country): say which night the clocks change and that the times after it shift by an hour.
 5. **The nights** (only if the person cares about the sky, or the trip is a camping or night trip):
-   - in Poland: `tonight_sky` for the place's coordinates when a night is within about 2.5 days (MET Norway's cloud forecast),
+   - `tonight_sky` for the place's coordinates (with `tz` abroad) when a night is within about 2.5 days (MET Norway's cloud forecast),
      `planets_tonight` for the planets and the clouds of the next nights, `meteor_showers` if a shower's maximum falls
      on the trip;
    - anywhere: `moon_times` for each night (moonrise, moonset, phase); a moon 50% lit or more that is up washes out
-     the faint stars; `sun_times` → `twilight.astronomical` for full darkness;
-   - abroad there is no cloud forecast here: say so.
+     the faint stars; `sun_times` → `twilight.astronomical` for full darkness.
 
 ## Rules
 
