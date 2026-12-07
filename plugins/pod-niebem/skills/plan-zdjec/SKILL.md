@@ -7,7 +7,7 @@ description: Plan the light for photos at a place and on given days - sunrise an
 
 The `slonce` tools compute the sun and the moon for any place and day (251 places by name - Polish cities, places for
 trips and a few cities abroad - and anywhere else by `lat`, `lon` and `tz`). `kosmos` adds the night sky and the
-clouds over Poland. Answer in the language the person writes in, and pass `lang` (`pl` or `en`) to every tool.
+clouds anywhere (with `tz` outside Poland). Answer in the language the person writes in, and pass `lang` (`pl` or `en`) to every tool.
 
 ## Steps
 
@@ -26,12 +26,12 @@ clouds over Poland. Answer in the language the person writes in, and pass `lang`
    - The Milky Way's bright core is a summer target in Poland: from about March (before dawn) to about October
      (evening), low in the south. From November to February it is not up in the dark hours; say so and suggest star
      trails or the winter sky instead. For a planet in the frame use `zodiak` `sky_at` only for where the planets are
-     (sign positions), or `kosmos` `planets_tonight` in Poland for their height and direction.
+     (sign positions), or `kosmos` `planets_tonight` (anywhere, with `tz` abroad) for their height and direction.
    - The moon itself: moonrise or moonset close to sunset or sunrise gives a moon over the landscape in soft light; a
      full moon rises near sunset.
-4. **Clouds** (Poland only): `kosmos` `tonight_sky` for the place's coordinates covers tonight; `planets_tonight`
+4. **Clouds**: `kosmos` `tonight_sky` for the place's coordinates (with `tz` abroad) covers tonight; `planets_tonight`
    has the clouds of the next nights where MET Norway's forecast reaches (about 2.5 days). Further ahead: say it is too
-   early for clouds. Abroad: no cloud data here.
+   early for clouds.
 
 ## Rules
 

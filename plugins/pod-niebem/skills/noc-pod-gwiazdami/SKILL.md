@@ -5,9 +5,9 @@ description: Plan a night of skywatching in Poland - whether the sky is worth a 
 
 # A night under the stars (Poland)
 
-The `kosmos` tools know the night sky over any place in Poland and its borderlands: give `lat` and `lon` of the place
-(latitude 48.5–55.5, longitude 13.5–25) and the verdict, ISS passes, planets and aurora are worked out for that very
-point, or name one of the 18 voivodeship cities (Białystok, Bydgoszcz, Gdańsk, Gorzów Wielkopolski, Katowice, Kielce,
+The `kosmos` tools know the night sky over any place on Earth: give `lat` and `lon` of the place (and outside Poland
+`tz`, its IANA time zone, e.g. `Europe/Lisbon`) and the verdict, clouds, ISS passes, planets and aurora are worked out
+for that very point, or name one of the 18 voivodeship cities (Białystok, Bydgoszcz, Gdańsk, Gorzów Wielkopolski, Katowice, Kielce,
 Kraków, Lublin, Łódź, Olsztyn, Opole, Poznań, Rzeszów, Szczecin, Toruń, Warszawa, Wrocław, Zielona Góra). For a town,
 a lake or a hut use its coordinates, not the nearest city. `slonce` gives the sun's and
 the moon's exact times for any place. Answer in the language the person writes in, and pass `lang` (`pl` or `en`) to
