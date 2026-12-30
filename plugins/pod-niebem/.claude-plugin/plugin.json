@@ -5,7 +5,7 @@
   "description": "Plan a night under the stars in Poland, a photo trip or the daylight of a trip anywhere.",
   "author": {
     "name": "doner.cloud",
-    "email": "aex.tomas@gmail.com",
+    "email": "kontakt@doner.cloud",
     "url": "https://doner.cloud/"
   },
   "homepage": "https://doner.cloud/",
@@ -23,6 +23,6 @@
     "poland"
   ],
   "documentationUrl": "https://github.com/adahyto/pod-niebem#readme",
-  "supportUrl": "mailto:aex.tomas@gmail.com",
+  "supportUrl": "mailto:kontakt@doner.cloud",
   "privacyPolicyUrl": "https://github.com/adahyto/pod-niebem#privacy"
 }

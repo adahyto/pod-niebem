@@ -1,7 +1,7 @@
 {
   "name": "doner-cloud",
   "description": "Plugins by doner.cloud: free tools for the sky, sunlight and sharing links",
-  "owner": { "name": "doner.cloud", "email": "aex.tomas@gmail.com" },
+  "owner": { "name": "doner.cloud", "email": "kontakt@doner.cloud" },
   "plugins": [
     {
       "name": "pod-niebem",

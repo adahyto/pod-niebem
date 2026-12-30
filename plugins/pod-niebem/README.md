@@ -49,4 +49,4 @@ godzina na wyjeździe z aparatem, ile dnia na szlak i kiedy zmrok na wyjeździe 
 doner.cloud i podaje link do strony z tymi samymi danymi. Serwery dostają tylko miejsce, datę i nazwę zjawiska (a urlhub
 linki planu, gdy poprosisz o wspólny link) i niczego z zapytania nie zapisują.
 
-Kontakt: aex.tomas@gmail.com · https://doner.cloud/
+Kontakt: kontakt@doner.cloud · https://doner.cloud/
